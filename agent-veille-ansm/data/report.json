@@ -1,21 +1,21 @@
 {
   "source_url": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
-  "observed_at": "2026-12-07T18:51:41+00:00",
-  "record_count": 307,
+  "observed_at": "2026-12-09T20:18:42+00:00",
+  "record_count": 309,
   "status_counts": {
     "Arrêt de commercialisation": 21,
-    "Remise à disposition": 97,
+    "Remise à disposition": 98,
     "Rupture de stock": 44,
-    "Tension d'approvisionnement": 145
+    "Tension d'approvisionnement": 146
   },
   "domain_counts": {
     "Infectiologie": 59,
-    "Cardiologie": 48,
-    "Oncologie/Radiothérapie": 36,
-    "Psychiatrie": 35,
+    "Cardiologie": 49,
+    "Oncologie/Radiothérapie": 37,
+    "Psychiatrie": 36,
     "Ophtalmologie": 29,
+    "Neurologie": 27,
     "Hépato-gastroentérologie": 26,
-    "Neurologie": 26,
     "Endocrinologie": 20,
     "Hématologie": 12,
     "Rhumatologie": 11,
@@ -23,7 +23,7 @@
     "Immunologie": 8,
     "Néphrologie": 8,
     "Dermatologie": 7,
-    "Gynécologie": 6,
+    "Gynécologie": 7,
     "ORL": 6,
     "Anesthésie/Réanimation/Soins intensifs": 5,
     "Pneumologie": 5,
@@ -35,15 +35,15 @@
   },
   "events_this_run": {
     "nouvelle_entree": 10,
-    "modification": 2,
-    "sortie_de_liste": 9
+    "modification": 1,
+    "sortie_de_liste": 8
   },
   "recent_events": [
     {
-      "event_at": "2026-12-07T18:51:41+00:00",
+      "event_at": "2026-12-09T20:18:42+00:00",
       "event_type": "nouvelle_entree",
-      "record_key": "c7783af29aca7a27be18",
-      "specialty": "Chlorhydrate d'oxybuprocaïne Thea 1,6 mg/0,4 ml, collyre en récipient unidose – Boites de 20 unidoses et boites de 100 unidoses – [chlorhydrate d'oxybuprocaïne] [MAJ/ACTION REQUISE]",
+      "record_key": "897558f42a5f2757490d",
+      "specialty": "Chibroxine 0,3%, collyre en solution – [norfloxacine] [MAJ]",
       "previous_status": "",
       "current_status": "Tension d'approvisionnement",
       "changed_fields": "entrée observée pour la première fois",
@@ -51,10 +51,10 @@
       "interpretation_note": "Nouvelle entrée dans la liste publique observée par le collecteur."
     },
     {
-      "event_at": "2026-12-07T18:51:41+00:00",
+      "event_at": "2026-12-09T20:18:42+00:00",
       "event_type": "nouvelle_entree",
-      "record_key": "28ac09be19604ad9eb37",
-      "specialty": "Diazépam Teva 5 mg, comprimé – [diazépam] [MAJ]",
+      "record_key": "4cb01dd1fbf65f0f571b",
+      "specialty": "Clomipramine 25 mg, comprimé pelliculé – [clomipramine (chlorhydrate de)] [MAJ]",
       "previous_status": "",
       "current_status": "Tension d'approvisionnement",
       "changed_fields": "entrée observée pour la première fois",
@@ -62,10 +62,10 @@
       "interpretation_note": "Nouvelle entrée dans la liste publique observée par le collecteur."
     },
     {
-      "event_at": "2026-12-07T18:51:41+00:00",
+      "event_at": "2026-12-09T20:18:42+00:00",
       "event_type": "nouvelle_entree",
-      "record_key": "962569de00edf334e9b4",
-      "specialty": "Diprostene, suspension injectable en seringue pré-remplie – [bétaméthasone (dipropionate de), bétaméthasone (phosphate sodique de)] [MAJ]",
+      "record_key": "76c65000bed15171d302",
+      "specialty": "Clomipramine 75 mg, comprimé pelliculé sécable – [clomipramine (chlorhydrate de)]",
       "previous_status": "",
       "current_status": "Tension d'approvisionnement",
       "changed_fields": "entrée observée pour la première fois",
@@ -73,10 +73,10 @@
       "interpretation_note": "Nouvelle entrée dans la liste publique observée par le collecteur."
     },
     {
-      "event_at": "2026-12-07T18:51:41+00:00",
+      "event_at": "2026-12-09T20:18:42+00:00",
       "event_type": "nouvelle_entree",
-      "record_key": "64e500a4fa843fb11f05",
-      "specialty": "Lutrelef 3,2 mg, poudre et solvant pour solution injectable – [gonadoréline (acétate de)] [MAJ]",
+      "record_key": "21b01ffced71fbb59b30",
+      "specialty": "Isentress 400 mg, comprimé pelliculé – [raltégravir potassique]",
       "previous_status": "",
       "current_status": "Tension d'approvisionnement",
       "changed_fields": "entrée observée pour la première fois",
@@ -84,21 +84,10 @@
       "interpretation_note": "Nouvelle entrée dans la liste publique observée par le collecteur."
     },
     {
-      "event_at": "2026-12-07T18:51:41+00:00",
+      "event_at": "2026-12-09T20:18:42+00:00",
       "event_type": "nouvelle_entree",
-      "record_key": "34151574ceef91a24cc3",
-      "specialty": "Lévofolinate de calcium Zentiva 10 mg/ml et 25 mg/2,5 ml, solution injectable (IM/IV) – [calcium (lévofolinate de) hydraté] [MAJ]",
-      "previous_status": "",
-      "current_status": "Tension d'approvisionnement",
-      "changed_fields": "entrée observée pour la première fois",
-      "source_url": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
-      "interpretation_note": "Nouvelle entrée dans la liste publique observée par le collecteur."
-    },
-    {
-      "event_at": "2026-12-07T18:51:41+00:00",
-      "event_type": "nouvelle_entree",
-      "record_key": "5d83629795ace21d9f48",
-      "specialty": "Malocide 50 mg comprimé pelliculé – [pyriméthamine] [MAJ]",
+      "record_key": "9bd97332aa85e8c4354c",
+      "specialty": "Methergin 0,20 mg/1 ml, solution injectable, ampoule (boite de 3 ampoules) - [méthylergométrine (maléate de)]",
       "previous_status": "",
       "current_status": "Rupture de stock",
       "changed_fields": "entrée observée pour la première fois",
@@ -106,21 +95,10 @@
       "interpretation_note": "Nouvelle entrée dans la liste publique observée par le collecteur."
     },
     {
-      "event_at": "2026-12-07T18:51:41+00:00",
+      "event_at": "2026-12-09T20:18:42+00:00",
       "event_type": "nouvelle_entree",
-      "record_key": "bea6a4dd5a486d99cae4",
-      "specialty": "Nexviadyme 100 mg, poudre pour solution à diluer pour perfusion – [avalglucosidase alfa] [MAJ]",
-      "previous_status": "",
-      "current_status": "Tension d'approvisionnement",
-      "changed_fields": "entrée observée pour la première fois",
-      "source_url": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
-      "interpretation_note": "Nouvelle entrée dans la liste publique observée par le collecteur."
-    },
-    {
-      "event_at": "2026-12-07T18:51:41+00:00",
-      "event_type": "nouvelle_entree",
-      "record_key": "4b2499166982d34b9b7b",
-      "specialty": "Nifédipine Viatris L.P. 30 mg, comprimé pelliculé à libération prolongée – [nifédipine] [MAJ]",
+      "record_key": "c8bae323efe11e7ab689",
+      "specialty": "Mytélase 10 mg, comprimé – [chlorure d'ambénonium] [MAJ]",
       "previous_status": "",
       "current_status": "Remise à disposition",
       "changed_fields": "entrée observée pour la première fois",
@@ -128,10 +106,10 @@
       "interpretation_note": "Nouvelle entrée dans la liste publique observée par le collecteur."
     },
     {
-      "event_at": "2026-12-07T18:51:41+00:00",
+      "event_at": "2026-12-09T20:18:42+00:00",
       "event_type": "nouvelle_entree",
-      "record_key": "5a45ff861e63ca61855c",
-      "specialty": "Nozinan 25 mg, comprimé pelliculé sécable – [lévomépromazine (maléate de)] [MAJ / ACTION REQUISE]",
+      "record_key": "95f9b13441f746dd18e1",
+      "specialty": "Palipéridone Teva, suspension injectable à libération prolongée – [palipéridone] [MAJ]",
       "previous_status": "",
       "current_status": "Tension d'approvisionnement",
       "changed_fields": "entrée observée pour la première fois",
@@ -139,31 +117,20 @@
       "interpretation_note": "Nouvelle entrée dans la liste publique observée par le collecteur."
     },
     {
-      "event_at": "2026-12-07T18:51:41+00:00",
+      "event_at": "2026-12-09T20:18:42+00:00",
       "event_type": "modification",
-      "record_key": "58867df791fca74cf802",
-      "specialty": "Ropinirole Teva 0,25 mg, 0,50 mg 1 mg et 2 mg, comprimés pelliculés – [ropinirole] [MAJ]",
-      "previous_status": "Remise à disposition",
-      "current_status": "Remise à disposition",
-      "changed_fields": "source_updated_at",
-      "source_url": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
-      "interpretation_note": "Modification des informations publiées ; vérifier le détail sur la page ANSM."
-    },
-    {
-      "event_at": "2026-12-07T18:51:41+00:00",
-      "event_type": "modification",
-      "record_key": "ed69889a43de535d4203",
-      "specialty": "Spécialités à base de furosémide 20 mg et 40 mg en comprimés – [furosémide] [MAJ]",
+      "record_key": "600a247ac5d8036fe6ae",
+      "specialty": "Rapamune 1 mg/ml, solution buvable – [sirolimus] [MAJ]",
       "previous_status": "Tension d'approvisionnement",
-      "current_status": "Tension d'approvisionnement",
-      "changed_fields": "source_updated_at",
+      "current_status": "Remise à disposition",
+      "changed_fields": "status, source_updated_at, availability_date",
       "source_url": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
       "interpretation_note": "Modification des informations publiées ; vérifier le détail sur la page ANSM."
     },
     {
-      "event_at": "2026-12-07T18:51:41+00:00",
+      "event_at": "2026-12-09T20:18:42+00:00",
       "event_type": "nouvelle_entree",
-      "record_key": "83d93add6746cadc995f",
+      "record_key": "d2fbd17b0c1f047b8fd9",
       "specialty": "Spécialités à base de témozolomide – [témozolomide]",
       "previous_status": "",
       "current_status": "Tension d'approvisionnement",
@@ -172,10 +139,32 @@
       "interpretation_note": "Nouvelle entrée dans la liste publique observée par le collecteur."
     },
     {
-      "event_at": "2026-12-07T18:51:41+00:00",
+      "event_at": "2026-12-09T20:18:42+00:00",
+      "event_type": "nouvelle_entree",
+      "record_key": "143570319ba0b2973678",
+      "specialty": "Valproate de sodium Aguettant 400 mg/4 ml, solution injectable – [sodium (valproate de)]",
+      "previous_status": "",
+      "current_status": "Tension d'approvisionnement",
+      "changed_fields": "entrée observée pour la première fois",
+      "source_url": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
+      "interpretation_note": "Nouvelle entrée dans la liste publique observée par le collecteur."
+    },
+    {
+      "event_at": "2026-12-09T20:18:42+00:00",
+      "event_type": "nouvelle_entree",
+      "record_key": "839986b056c6256fa82d",
+      "specialty": "Winrevair 60mg, poudre et solvant pour solution injectable – [sotatercept] [MAJ]",
+      "previous_status": "",
+      "current_status": "Tension d'approvisionnement",
+      "changed_fields": "entrée observée pour la première fois",
+      "source_url": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
+      "interpretation_note": "Nouvelle entrée dans la liste publique observée par le collecteur."
+    },
+    {
+      "event_at": "2026-12-09T20:18:42+00:00",
       "event_type": "sortie_de_liste",
-      "record_key": "302c59af6df819dff4eb",
-      "specialty": "Lutrelef 3,2 mg, poudre et solvant pour solution injectable – [gonadoréline (acétate de)]",
+      "record_key": "21f228e3ea11c0777164",
+      "specialty": "Clomipramine Viatris 25 mg, comprimé pelliculé – [clomipramine (chlorhydrate de)]",
       "previous_status": "Tension d'approvisionnement",
       "current_status": "",
       "changed_fields": "entrée absente du dernier instantané",
@@ -183,10 +172,21 @@
       "interpretation_note": "Sortie de la liste observée. Ne signifie pas à elle seule que la disponibilité est rétablie."
     },
     {
-      "event_at": "2026-12-07T18:51:41+00:00",
+      "event_at": "2026-12-09T20:18:42+00:00",
       "event_type": "sortie_de_liste",
-      "record_key": "41efb2167a22c556a186",
-      "specialty": "Lévofolinate de calcium Zentiva 10 mg/ml et 25 mg/2,5 ml, solution injectable (IM/IV) – [calcium (lévofolinate de) hydraté]",
+      "record_key": "4e7c0bfedbc6a20f08a0",
+      "specialty": "Rovamycine 1,5 millions UI, lyophilisat pour usage parentéral – [spiramycine]",
+      "previous_status": "Remise à disposition",
+      "current_status": "",
+      "changed_fields": "entrée absente du dernier instantané",
+      "source_url": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
+      "interpretation_note": "Sortie de la liste observée. Ne signifie pas à elle seule que la disponibilité est rétablie."
+    },
+    {
+      "event_at": "2026-12-09T20:18:42+00:00",
+      "event_type": "sortie_de_liste",
+      "record_key": "83d93add6746cadc995f",
+      "specialty": "Spécialités à base de témozolomide – [témozolomide]",
       "previous_status": "Tension d'approvisionnement",
       "current_status": "",
       "changed_fields": "entrée absente du dernier instantané",
@@ -194,10 +194,10 @@
       "interpretation_note": "Sortie de la liste observée. Ne signifie pas à elle seule que la disponibilité est rétablie."
     },
     {
-      "event_at": "2026-12-07T18:51:41+00:00",
+      "event_at": "2026-12-09T20:18:42+00:00",
       "event_type": "sortie_de_liste",
-      "record_key": "7045934606261f6b40de",
-      "specialty": "Nifédipine Viatris L.P. 30 mg, comprimé pelliculé à libération prolongée – [nifédipine]",
+      "record_key": "b4351c4bed5f93a91e40",
+      "specialty": "Mytélase 10 mg, comprimé – [Chlorure d'ambénonium]",
       "previous_status": "Tension d'approvisionnement",
       "current_status": "",
       "changed_fields": "entrée absente du dernier instantané",
@@ -205,10 +205,10 @@
       "interpretation_note": "Sortie de la liste observée. Ne signifie pas à elle seule que la disponibilité est rétablie."
     },
     {
-      "event_at": "2026-12-07T18:51:41+00:00",
+      "event_at": "2026-12-09T20:18:42+00:00",
       "event_type": "sortie_de_liste",
-      "record_key": "7dc224251c7e5cad8f4f",
-      "specialty": "Malocide 50 mg comprimé pelliculé – [pyriméthamine]",
+      "record_key": "b4a19c975c47cd99f701",
+      "specialty": "Methergin 0,20 mg/1 ml, solution injectable, ampoule (boite de 3 ampoules) - [méthylergométrine (maléate de)]",
       "previous_status": "Rupture de stock",
       "current_status": "",
       "changed_fields": "entrée absente du dernier instantané",
@@ -216,10 +216,10 @@
       "interpretation_note": "Sortie de la liste observée. Ne signifie pas à elle seule que la disponibilité est rétablie."
     },
     {
-      "event_at": "2026-12-07T18:51:41+00:00",
+      "event_at": "2026-12-09T20:18:42+00:00",
       "event_type": "sortie_de_liste",
-      "record_key": "917d8e4d628109b2e582",
-      "specialty": "Chlorhydrate d'oxybuprocaïne Thea 1,6 mg/0,4 ml, collyre en récipient unidose – Boites de 20 unidoses et boites de 100 unidoses – [chlorhydrate d'oxybuprocaïne]",
+      "record_key": "bac6f071109ad9a862a9",
+      "specialty": "Palipéridone Teva, suspension injectable à libération prolongée – [palipéridone]",
       "previous_status": "Tension d'approvisionnement",
       "current_status": "",
       "changed_fields": "entrée absente du dernier instantané",
@@ -227,10 +227,10 @@
       "interpretation_note": "Sortie de la liste observée. Ne signifie pas à elle seule que la disponibilité est rétablie."
     },
     {
-      "event_at": "2026-12-07T18:51:41+00:00",
+      "event_at": "2026-12-09T20:18:42+00:00",
       "event_type": "sortie_de_liste",
-      "record_key": "b0b4ffad1bfdec578e4a",
-      "specialty": "Diprostene, suspension injectable en seringue pré-remplie – [bétaméthasone (dipropionate de), bétaméthasone (phosphate sodique de)]",
+      "record_key": "e2621e14ff4dc84cd770",
+      "specialty": "Chibroxine 0,3%, collyre en solution – [norfloxacine]",
       "previous_status": "Tension d'approvisionnement",
       "current_status": "",
       "changed_fields": "entrée absente du dernier instantané",
@@ -238,32 +238,10 @@
       "interpretation_note": "Sortie de la liste observée. Ne signifie pas à elle seule que la disponibilité est rétablie."
     },
     {
-      "event_at": "2026-12-07T18:51:41+00:00",
+      "event_at": "2026-12-09T20:18:42+00:00",
       "event_type": "sortie_de_liste",
-      "record_key": "c00d994cc10ceb119ac3",
-      "specialty": "Nexviadyme 100 mg, poudre pour solution à diluer pour perfusion – [avalglucosidase alfa]",
-      "previous_status": "Rupture de stock",
-      "current_status": "",
-      "changed_fields": "entrée absente du dernier instantané",
-      "source_url": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
-      "interpretation_note": "Sortie de la liste observée. Ne signifie pas à elle seule que la disponibilité est rétablie."
-    },
-    {
-      "event_at": "2026-12-07T18:51:41+00:00",
-      "event_type": "sortie_de_liste",
-      "record_key": "e28e9d9cda384ba225ae",
-      "specialty": "Diazépam Teva 5 mg, comprimé – [diazépam]",
-      "previous_status": "Tension d'approvisionnement",
-      "current_status": "",
-      "changed_fields": "entrée absente du dernier instantané",
-      "source_url": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
-      "interpretation_note": "Sortie de la liste observée. Ne signifie pas à elle seule que la disponibilité est rétablie."
-    },
-    {
-      "event_at": "2026-12-07T18:51:41+00:00",
-      "event_type": "sortie_de_liste",
-      "record_key": "fc70b255eb183fc48bd2",
-      "specialty": "Nozinan 25 mg, comprimé pelliculé sécable – [lévomépromazine (maléate de)]",
+      "record_key": "f316b92226c11c4b3f0d",
+      "specialty": "Winrevair 60mg, poudre et solvant pour solution injectable – [sotatercept]",
       "previous_status": "Tension d'approvisionnement",
       "current_status": "",
       "changed_fields": "entrée absente du dernier instantané",
