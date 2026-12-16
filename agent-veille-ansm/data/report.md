@@ -1,21 +1,21 @@
 # Rapport de veille ANSM
 
-- Dernière collecte réussie : 2026-12-15T01:04:04+00:00
-- Entrées publiées : 311
+- Dernière collecte réussie : 2026-12-16T16:53:59+00:00
+- Entrées publiées : 312
 - Source : https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments
 
 ## Répartition par statut
 
 - Arrêt de commercialisation : 21
-- Remise à disposition : 97
-- Rupture de stock : 44
-- Tension d'approvisionnement : 149
+- Remise à disposition : 98
+- Rupture de stock : 43
+- Tension d'approvisionnement : 150
 
 ## Changements détectés lors de cette collecte
 
-- Nouvelles entrées : 6
-- Modifications : 1
-- Sorties de liste : 3
+- Nouvelles entrées : 13
+- Modifications : 2
+- Sorties de liste : 12
 
 ## Limite d'interprétation
 
