@@ -1,6 +1,6 @@
 # Rapport de veille ANSM
 
-- Dernière collecte réussie : 2026-12-18T12:17:17+00:00
+- Dernière collecte réussie : 2026-12-21T14:40:27+00:00
 - Entrées publiées : 311
 - Source : https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments
 
@@ -13,9 +13,9 @@
 
 ## Changements détectés lors de cette collecte
 
-- Nouvelles entrées : 3
+- Nouvelles entrées : 6
 - Modifications : 1
-- Sorties de liste : 4
+- Sorties de liste : 6
 
 ## Limite d'interprétation
 

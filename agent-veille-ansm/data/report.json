@@ -1,6 +1,6 @@
 {
   "source_url": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
-  "observed_at": "2026-12-18T12:17:17+00:00",
+  "observed_at": "2026-12-21T14:40:27+00:00",
   "record_count": 311,
   "status_counts": {
     "Arrêt de commercialisation": 21,
@@ -11,8 +11,8 @@
   "domain_counts": {
     "Infectiologie": 60,
     "Cardiologie": 50,
-    "Oncologie/Radiothérapie": 37,
-    "Psychiatrie": 35,
+    "Oncologie/Radiothérapie": 36,
+    "Psychiatrie": 36,
     "Ophtalmologie": 29,
     "Neurologie": 28,
     "Hépato-gastroentérologie": 26,
@@ -34,38 +34,16 @@
     "Urologie": 1
   },
   "events_this_run": {
-    "nouvelle_entree": 3,
+    "nouvelle_entree": 6,
     "modification": 1,
-    "sortie_de_liste": 4
+    "sortie_de_liste": 6
   },
   "recent_events": [
     {
-      "event_at": "2026-12-18T12:17:17+00:00",
-      "event_type": "modification",
-      "record_key": "f22c5e79c96917cd1cb1",
-      "specialty": "Fluorouracile Accord 50 mg/ml, solution à diluer pour perfusion, flacon de 100 ml – [fluorouracile] [MAJ]",
-      "previous_status": "Tension d'approvisionnement",
-      "current_status": "Tension d'approvisionnement",
-      "changed_fields": "source_updated_at, specialty",
-      "source_url": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
-      "interpretation_note": "Modification des informations publiées ; vérifier le détail sur la page ANSM."
-    },
-    {
-      "event_at": "2026-12-18T12:17:17+00:00",
+      "event_at": "2026-12-21T14:40:27+00:00",
       "event_type": "nouvelle_entree",
-      "record_key": "4526bea8dae586758e79",
-      "specialty": "Kaleorid LP 600 mg et 1000 mg, comprimés à libération prolongée – [potassium (chlorure de)] [MAJ]",
-      "previous_status": "",
-      "current_status": "Tension d'approvisionnement",
-      "changed_fields": "entrée observée pour la première fois",
-      "source_url": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
-      "interpretation_note": "Nouvelle entrée dans la liste publique observée par le collecteur."
-    },
-    {
-      "event_at": "2026-12-18T12:17:17+00:00",
-      "event_type": "nouvelle_entree",
-      "record_key": "a11b2b18ea3b1e8bc07b",
-      "specialty": "Plaquenil 200 mg, comprimé pelliculé – [hydroxychloroquine (sulfate d')] [MAJ]",
+      "record_key": "621774f6a6784f22bbb3",
+      "specialty": "Apidra solostar 100 unités/ml, solution injectable en stylo prérempli – [insuline glulisine ((bactérie/escherichia coli))] [MAJ]",
       "previous_status": "",
       "current_status": "Remise à disposition",
       "changed_fields": "entrée observée pour la première fois",
@@ -73,10 +51,10 @@
       "interpretation_note": "Nouvelle entrée dans la liste publique observée par le collecteur."
     },
     {
-      "event_at": "2026-12-18T12:17:17+00:00",
+      "event_at": "2026-12-21T14:40:27+00:00",
       "event_type": "nouvelle_entree",
-      "record_key": "fb02163686c45ef7f190",
-      "specialty": "Spécialités à base de Venlafaxine LP 37,5 mg et LP 75 mg en gélule à libération prolongée – [venlafaxine] [MAJ]",
+      "record_key": "20dcd7b09c5d15be177c",
+      "specialty": "Capvaxive, solution injectable en seringue préremplie – [vaccin pneumococcique polyosidique conjugué (21-valent)] [MAJ]",
       "previous_status": "",
       "current_status": "Tension d'approvisionnement",
       "changed_fields": "entrée observée pour la première fois",
@@ -84,10 +62,76 @@
       "interpretation_note": "Nouvelle entrée dans la liste publique observée par le collecteur."
     },
     {
-      "event_at": "2026-12-18T12:17:17+00:00",
+      "event_at": "2026-12-21T14:40:27+00:00",
+      "event_type": "modification",
+      "record_key": "4cb01dd1fbf65f0f571b",
+      "specialty": "Clomipramine 25 mg, comprimé pelliculé – [clomipramine (chlorhydrate de)] [MAJ]",
+      "previous_status": "Tension d'approvisionnement",
+      "current_status": "Tension d'approvisionnement",
+      "changed_fields": "source_updated_at",
+      "source_url": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
+      "interpretation_note": "Modification des informations publiées ; vérifier le détail sur la page ANSM."
+    },
+    {
+      "event_at": "2026-12-21T14:40:27+00:00",
+      "event_type": "nouvelle_entree",
+      "record_key": "875224650eb3f5beb6fe",
+      "specialty": "Olanzapine 20 mg, comprimé orodispersible – [olanzapine]",
+      "previous_status": "",
+      "current_status": "Rupture de stock",
+      "changed_fields": "entrée observée pour la première fois",
+      "source_url": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
+      "interpretation_note": "Nouvelle entrée dans la liste publique observée par le collecteur."
+    },
+    {
+      "event_at": "2026-12-21T14:40:27+00:00",
+      "event_type": "nouvelle_entree",
+      "record_key": "de37319db0aa647b1c50",
+      "specialty": "Sectral 40 mg/ml, solution buvable en flacon – [acébutolol (chlorhydrate d')] [MAJ]",
+      "previous_status": "",
+      "current_status": "Tension d'approvisionnement",
+      "changed_fields": "entrée observée pour la première fois",
+      "source_url": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
+      "interpretation_note": "Nouvelle entrée dans la liste publique observée par le collecteur."
+    },
+    {
+      "event_at": "2026-12-21T14:40:27+00:00",
+      "event_type": "nouvelle_entree",
+      "record_key": "ee4065288b9a82119a67",
+      "specialty": "Tamiflu 6 mg/ml, poudre pour suspension buvable – [oseltamivir (phosphate d')] [MAJ] [ACTION REQUISE]",
+      "previous_status": "",
+      "current_status": "Tension d'approvisionnement",
+      "changed_fields": "entrée observée pour la première fois",
+      "source_url": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
+      "interpretation_note": "Nouvelle entrée dans la liste publique observée par le collecteur."
+    },
+    {
+      "event_at": "2026-12-21T14:40:27+00:00",
+      "event_type": "nouvelle_entree",
+      "record_key": "ca5075d3f361c7c060fa",
+      "specialty": "Xarelto 1 mg/mL, granulés pour supension buvable – flacon de 250 ml – [rivaroxaban] [MAJ]",
+      "previous_status": "",
+      "current_status": "Tension d'approvisionnement",
+      "changed_fields": "entrée observée pour la première fois",
+      "source_url": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
+      "interpretation_note": "Nouvelle entrée dans la liste publique observée par le collecteur."
+    },
+    {
+      "event_at": "2026-12-21T14:40:27+00:00",
       "event_type": "sortie_de_liste",
-      "record_key": "4e5ee74e351f77b95530",
-      "specialty": "Plaquenil 200 mg, comprimé pelliculé – [hydroxychloroquine (sulfate d')]",
+      "record_key": "114c45ffc26ab4b2352f",
+      "specialty": "Xarelto 1 mg/mL, granulés pour supension buvable, flacon de 250 ml – [rivaroxaban]",
+      "previous_status": "Rupture de stock",
+      "current_status": "",
+      "changed_fields": "entrée absente du dernier instantané",
+      "source_url": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
+      "interpretation_note": "Sortie de la liste observée. Ne signifie pas à elle seule que la disponibilité est rétablie."
+    },
+    {
+      "event_at": "2026-12-21T14:40:27+00:00",
+      "event_type": "sortie_de_liste",
+      "record_key": "1a61aac12f60bfe879fb",
+      "specialty": "Sectral 40 mg/ml, solution buvable en flacon – [acébutolol (chlorhydrate d')]",
       "previous_status": "Tension d'approvisionnement",
       "current_status": "",
       "changed_fields": "entrée absente du dernier instantané",
@@ -95,10 +139,32 @@
       "interpretation_note": "Sortie de la liste observée. Ne signifie pas à elle seule que la disponibilité est rétablie."
     },
     {
-      "event_at": "2026-12-18T12:17:17+00:00",
+      "event_at": "2026-12-21T14:40:27+00:00",
       "event_type": "sortie_de_liste",
-      "record_key": "694d1a612f327bec9643",
-      "specialty": "Méthylphénidate Viatris LP, comprimé à libération prolongée – [méthylphénidate (chlorhydrate de)]",
+      "record_key": "64400b577b1574458dee",
+      "specialty": "Apidra solostar 100 unités/ml, solution injectable en stylo prérempli – [insuline glulisine ((bactérie/escherichia coli))]",
+      "previous_status": "Tension d'approvisionnement",
+      "current_status": "",
+      "changed_fields": "entrée absente du dernier instantané",
+      "source_url": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
+      "interpretation_note": "Sortie de la liste observée. Ne signifie pas à elle seule que la disponibilité est rétablie."
+    },
+    {
+      "event_at": "2026-12-21T14:40:27+00:00",
+      "event_type": "sortie_de_liste",
+      "record_key": "b43979b0e0dc5270cd9b",
+      "specialty": "Tamiflu 6 mg/ml, poudre pour suspension buvable – [oséltamivir (phosphate d')] [ACTION REQUISE]",
+      "previous_status": "Tension d'approvisionnement",
+      "current_status": "",
+      "changed_fields": "entrée absente du dernier instantané",
+      "source_url": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
+      "interpretation_note": "Sortie de la liste observée. Ne signifie pas à elle seule que la disponibilité est rétablie."
+    },
+    {
+      "event_at": "2026-12-21T14:40:27+00:00",
+      "event_type": "sortie_de_liste",
+      "record_key": "c950f63c06c6acf7c447",
+      "specialty": "Cardioxane 500 mg, poudre pour solution pour perfusion – [dexrazoxane (chlorhydrate de)]",
       "previous_status": "Remise à disposition",
       "current_status": "",
       "changed_fields": "entrée absente du dernier instantané",
@@ -106,22 +172,11 @@
       "interpretation_note": "Sortie de la liste observée. Ne signifie pas à elle seule que la disponibilité est rétablie."
     },
     {
-      "event_at": "2026-12-18T12:17:17+00:00",
+      "event_at": "2026-12-21T14:40:27+00:00",
       "event_type": "sortie_de_liste",
-      "record_key": "729e684be6c0e99905fc",
-      "specialty": "Spécialités à base de Venlafaxine LP 37,5 mg et LP 75 mg en gélule à libération prolongée – [venlafaxine]",
+      "record_key": "e63aa43d2d10f9caed2a",
+      "specialty": "Capvaxive, solution injectable en seringue préremplie – [vaccin pneumococcique polyosidique conjugué (21-valent)]",
       "previous_status": "Tension d'approvisionnement",
-      "current_status": "",
-      "changed_fields": "entrée absente du dernier instantané",
-      "source_url": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
-      "interpretation_note": "Sortie de la liste observée. Ne signifie pas à elle seule que la disponibilité est rétablie."
-    },
-    {
-      "event_at": "2026-12-18T12:17:17+00:00",
-      "event_type": "sortie_de_liste",
-      "record_key": "d472ee83c93072a0b28f",
-      "specialty": "Kaleorid LP 600 mg et 1000 mg, comprimés à libération prolongée – [potassium (chlorure de)]",
-      "previous_status": "Rupture de stock",
       "current_status": "",
       "changed_fields": "entrée absente du dernier instantané",
       "source_url": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
