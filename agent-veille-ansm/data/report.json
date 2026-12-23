@@ -1,16 +1,16 @@
 {
   "source_url": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
-  "observed_at": "2026-12-21T14:40:27+00:00",
-  "record_count": 311,
+  "observed_at": "2026-12-23T13:24:49+00:00",
+  "record_count": 312,
   "status_counts": {
     "Arrêt de commercialisation": 21,
-    "Remise à disposition": 98,
+    "Remise à disposition": 99,
     "Rupture de stock": 42,
     "Tension d'approvisionnement": 150
   },
   "domain_counts": {
     "Infectiologie": 60,
-    "Cardiologie": 50,
+    "Cardiologie": 51,
     "Oncologie/Radiothérapie": 36,
     "Psychiatrie": 36,
     "Ophtalmologie": 29,
@@ -34,16 +34,38 @@
     "Urologie": 1
   },
   "events_this_run": {
-    "nouvelle_entree": 6,
+    "nouvelle_entree": 3,
     "modification": 1,
-    "sortie_de_liste": 6
+    "sortie_de_liste": 2
   },
   "recent_events": [
     {
-      "event_at": "2026-12-21T14:40:27+00:00",
+      "event_at": "2026-12-23T13:24:49+00:00",
       "event_type": "nouvelle_entree",
-      "record_key": "621774f6a6784f22bbb3",
-      "specialty": "Apidra solostar 100 unités/ml, solution injectable en stylo prérempli – [insuline glulisine ((bactérie/escherichia coli))] [MAJ]",
+      "record_key": "19595a0a4d44b4b8c795",
+      "specialty": "Clomipramine 75 mg, comprimé pelliculé sécable – [clomipramine (chlorhydrate de)] [MAJ]",
+      "previous_status": "",
+      "current_status": "Tension d'approvisionnement",
+      "changed_fields": "entrée observée pour la première fois",
+      "source_url": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
+      "interpretation_note": "Nouvelle entrée dans la liste publique observée par le collecteur."
+    },
+    {
+      "event_at": "2026-12-23T13:24:49+00:00",
+      "event_type": "nouvelle_entree",
+      "record_key": "97073366f6afbe7a5bd9",
+      "specialty": "Spécialités à base de bosentan monohydraté 62,5 mg – [bosentan monohydraté]",
+      "previous_status": "",
+      "current_status": "Tension d'approvisionnement",
+      "changed_fields": "entrée observée pour la première fois",
+      "source_url": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
+      "interpretation_note": "Nouvelle entrée dans la liste publique observée par le collecteur."
+    },
+    {
+      "event_at": "2026-12-23T13:24:49+00:00",
+      "event_type": "nouvelle_entree",
+      "record_key": "2337ed32ce64a6f1fff9",
+      "specialty": "Spécialités à base de fluoxétine 20 mg en gélule et en comprimé dispersible sécable – [fluoxétine] [MAJ]",
       "previous_status": "",
       "current_status": "Remise à disposition",
       "changed_fields": "entrée observée pour la première fois",
@@ -51,21 +73,10 @@
       "interpretation_note": "Nouvelle entrée dans la liste publique observée par le collecteur."
     },
     {
-      "event_at": "2026-12-21T14:40:27+00:00",
-      "event_type": "nouvelle_entree",
-      "record_key": "20dcd7b09c5d15be177c",
-      "specialty": "Capvaxive, solution injectable en seringue préremplie – [vaccin pneumococcique polyosidique conjugué (21-valent)] [MAJ]",
-      "previous_status": "",
-      "current_status": "Tension d'approvisionnement",
-      "changed_fields": "entrée observée pour la première fois",
-      "source_url": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
-      "interpretation_note": "Nouvelle entrée dans la liste publique observée par le collecteur."
-    },
-    {
-      "event_at": "2026-12-21T14:40:27+00:00",
+      "event_at": "2026-12-23T13:24:49+00:00",
       "event_type": "modification",
-      "record_key": "4cb01dd1fbf65f0f571b",
-      "specialty": "Clomipramine 25 mg, comprimé pelliculé – [clomipramine (chlorhydrate de)] [MAJ]",
+      "record_key": "4666422971102907aa94",
+      "specialty": "Téralithe LP 400 mg, comprimé sécable à libération prolongée – [lithium (carbonate de)] [MAJ]",
       "previous_status": "Tension d'approvisionnement",
       "current_status": "Tension d'approvisionnement",
       "changed_fields": "source_updated_at",
@@ -73,65 +84,10 @@
       "interpretation_note": "Modification des informations publiées ; vérifier le détail sur la page ANSM."
     },
     {
-      "event_at": "2026-12-21T14:40:27+00:00",
-      "event_type": "nouvelle_entree",
-      "record_key": "875224650eb3f5beb6fe",
-      "specialty": "Olanzapine 20 mg, comprimé orodispersible – [olanzapine]",
-      "previous_status": "",
-      "current_status": "Rupture de stock",
-      "changed_fields": "entrée observée pour la première fois",
-      "source_url": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
-      "interpretation_note": "Nouvelle entrée dans la liste publique observée par le collecteur."
-    },
-    {
-      "event_at": "2026-12-21T14:40:27+00:00",
-      "event_type": "nouvelle_entree",
-      "record_key": "de37319db0aa647b1c50",
-      "specialty": "Sectral 40 mg/ml, solution buvable en flacon – [acébutolol (chlorhydrate d')] [MAJ]",
-      "previous_status": "",
-      "current_status": "Tension d'approvisionnement",
-      "changed_fields": "entrée observée pour la première fois",
-      "source_url": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
-      "interpretation_note": "Nouvelle entrée dans la liste publique observée par le collecteur."
-    },
-    {
-      "event_at": "2026-12-21T14:40:27+00:00",
-      "event_type": "nouvelle_entree",
-      "record_key": "ee4065288b9a82119a67",
-      "specialty": "Tamiflu 6 mg/ml, poudre pour suspension buvable – [oseltamivir (phosphate d')] [MAJ] [ACTION REQUISE]",
-      "previous_status": "",
-      "current_status": "Tension d'approvisionnement",
-      "changed_fields": "entrée observée pour la première fois",
-      "source_url": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
-      "interpretation_note": "Nouvelle entrée dans la liste publique observée par le collecteur."
-    },
-    {
-      "event_at": "2026-12-21T14:40:27+00:00",
-      "event_type": "nouvelle_entree",
-      "record_key": "ca5075d3f361c7c060fa",
-      "specialty": "Xarelto 1 mg/mL, granulés pour supension buvable – flacon de 250 ml – [rivaroxaban] [MAJ]",
-      "previous_status": "",
-      "current_status": "Tension d'approvisionnement",
-      "changed_fields": "entrée observée pour la première fois",
-      "source_url": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
-      "interpretation_note": "Nouvelle entrée dans la liste publique observée par le collecteur."
-    },
-    {
-      "event_at": "2026-12-21T14:40:27+00:00",
+      "event_at": "2026-12-23T13:24:49+00:00",
       "event_type": "sortie_de_liste",
-      "record_key": "114c45ffc26ab4b2352f",
-      "specialty": "Xarelto 1 mg/mL, granulés pour supension buvable, flacon de 250 ml – [rivaroxaban]",
-      "previous_status": "Rupture de stock",
-      "current_status": "",
-      "changed_fields": "entrée absente du dernier instantané",
-      "source_url": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
-      "interpretation_note": "Sortie de la liste observée. Ne signifie pas à elle seule que la disponibilité est rétablie."
-    },
-    {
-      "event_at": "2026-12-21T14:40:27+00:00",
-      "event_type": "sortie_de_liste",
-      "record_key": "1a61aac12f60bfe879fb",
-      "specialty": "Sectral 40 mg/ml, solution buvable en flacon – [acébutolol (chlorhydrate d')]",
+      "record_key": "76c65000bed15171d302",
+      "specialty": "Clomipramine 75 mg, comprimé pelliculé sécable – [clomipramine (chlorhydrate de)]",
       "previous_status": "Tension d'approvisionnement",
       "current_status": "",
       "changed_fields": "entrée absente du dernier instantané",
@@ -139,43 +95,10 @@
       "interpretation_note": "Sortie de la liste observée. Ne signifie pas à elle seule que la disponibilité est rétablie."
     },
     {
-      "event_at": "2026-12-21T14:40:27+00:00",
+      "event_at": "2026-12-23T13:24:49+00:00",
       "event_type": "sortie_de_liste",
-      "record_key": "64400b577b1574458dee",
-      "specialty": "Apidra solostar 100 unités/ml, solution injectable en stylo prérempli – [insuline glulisine ((bactérie/escherichia coli))]",
-      "previous_status": "Tension d'approvisionnement",
-      "current_status": "",
-      "changed_fields": "entrée absente du dernier instantané",
-      "source_url": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
-      "interpretation_note": "Sortie de la liste observée. Ne signifie pas à elle seule que la disponibilité est rétablie."
-    },
-    {
-      "event_at": "2026-12-21T14:40:27+00:00",
-      "event_type": "sortie_de_liste",
-      "record_key": "b43979b0e0dc5270cd9b",
-      "specialty": "Tamiflu 6 mg/ml, poudre pour suspension buvable – [oséltamivir (phosphate d')] [ACTION REQUISE]",
-      "previous_status": "Tension d'approvisionnement",
-      "current_status": "",
-      "changed_fields": "entrée absente du dernier instantané",
-      "source_url": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
-      "interpretation_note": "Sortie de la liste observée. Ne signifie pas à elle seule que la disponibilité est rétablie."
-    },
-    {
-      "event_at": "2026-12-21T14:40:27+00:00",
-      "event_type": "sortie_de_liste",
-      "record_key": "c950f63c06c6acf7c447",
-      "specialty": "Cardioxane 500 mg, poudre pour solution pour perfusion – [dexrazoxane (chlorhydrate de)]",
-      "previous_status": "Remise à disposition",
-      "current_status": "",
-      "changed_fields": "entrée absente du dernier instantané",
-      "source_url": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
-      "interpretation_note": "Sortie de la liste observée. Ne signifie pas à elle seule que la disponibilité est rétablie."
-    },
-    {
-      "event_at": "2026-12-21T14:40:27+00:00",
-      "event_type": "sortie_de_liste",
-      "record_key": "e63aa43d2d10f9caed2a",
-      "specialty": "Capvaxive, solution injectable en seringue préremplie – [vaccin pneumococcique polyosidique conjugué (21-valent)]",
+      "record_key": "835db16ea0de5a7a683a",
+      "specialty": "Spécialités à base de fluoxétine 20 mg en gélule et en comprimé dispersible sécable – [fluoxétine]",
       "previous_status": "Tension d'approvisionnement",
       "current_status": "",
       "changed_fields": "entrée absente du dernier instantané",
