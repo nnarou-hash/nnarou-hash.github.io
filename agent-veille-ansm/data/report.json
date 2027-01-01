@@ -1,17 +1,17 @@
 {
   "source_url": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
-  "observed_at": "2026-12-30T13:53:53+00:00",
-  "record_count": 312,
+  "observed_at": "2027-01-01T14:44:06+00:00",
+  "record_count": 313,
   "status_counts": {
-    "Arrêt de commercialisation": 21,
+    "Arrêt de commercialisation": 22,
     "Remise à disposition": 94,
-    "Rupture de stock": 43,
-    "Tension d'approvisionnement": 154
+    "Rupture de stock": 44,
+    "Tension d'approvisionnement": 153
   },
   "domain_counts": {
     "Infectiologie": 60,
     "Cardiologie": 52,
-    "Oncologie/Radiothérapie": 37,
+    "Oncologie/Radiothérapie": 38,
     "Psychiatrie": 36,
     "Ophtalmologie": 29,
     "Neurologie": 28,
@@ -34,60 +34,16 @@
     "Urologie": 1
   },
   "events_this_run": {
-    "nouvelle_entree": 7,
-    "modification": 0,
-    "sortie_de_liste": 3
+    "nouvelle_entree": 3,
+    "modification": 1,
+    "sortie_de_liste": 2
   },
   "recent_events": [
     {
-      "event_at": "2026-12-30T13:53:53+00:00",
+      "event_at": "2027-01-01T14:44:06+00:00",
       "event_type": "nouvelle_entree",
-      "record_key": "78429ae4a8a193083be8",
-      "specialty": "Bosentan 125 mg, comprimé pelliculé – [bosentan monohydraté] [MAJ]",
-      "previous_status": "",
-      "current_status": "Tension d'approvisionnement",
-      "changed_fields": "entrée observée pour la première fois",
-      "source_url": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
-      "interpretation_note": "Nouvelle entrée dans la liste publique observée par le collecteur."
-    },
-    {
-      "event_at": "2026-12-30T13:53:53+00:00",
-      "event_type": "nouvelle_entree",
-      "record_key": "aaee0a092a9fe3c7beb3",
-      "specialty": "Diamox 500 mg, poudre et solvant pour préparation injectable – [acétazolamide] [MAJ]",
-      "previous_status": "",
-      "current_status": "Tension d'approvisionnement",
-      "changed_fields": "entrée observée pour la première fois",
-      "source_url": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
-      "interpretation_note": "Nouvelle entrée dans la liste publique observée par le collecteur."
-    },
-    {
-      "event_at": "2026-12-30T13:53:53+00:00",
-      "event_type": "nouvelle_entree",
-      "record_key": "0acb33f786818444424c",
-      "specialty": "Kytril 2 mg, comprimé pelliculé – [granisétron (chlorhydrate de)]",
-      "previous_status": "",
-      "current_status": "Tension d'approvisionnement",
-      "changed_fields": "entrée observée pour la première fois",
-      "source_url": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
-      "interpretation_note": "Nouvelle entrée dans la liste publique observée par le collecteur."
-    },
-    {
-      "event_at": "2026-12-30T13:53:53+00:00",
-      "event_type": "nouvelle_entree",
-      "record_key": "7f3dc724ad77d8f0bac9",
-      "specialty": "Neuleptil 4 pour cent, solution buvable – [propériciazine]",
-      "previous_status": "",
-      "current_status": "Tension d'approvisionnement",
-      "changed_fields": "entrée observée pour la première fois",
-      "source_url": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
-      "interpretation_note": "Nouvelle entrée dans la liste publique observée par le collecteur."
-    },
-    {
-      "event_at": "2026-12-30T13:53:53+00:00",
-      "event_type": "nouvelle_entree",
-      "record_key": "c9a6d39136d30707ca1d",
-      "specialty": "Phelinun 200 mg, poudre et solvant pour solution à diluer pour perfusion – [melphalan (chlorhydrate de)]",
+      "record_key": "bc80ab79aee981a49a9d",
+      "specialty": "Bexarotène Cipla 75 mg, capsule molle – [bexarotène]",
       "previous_status": "",
       "current_status": "Rupture de stock",
       "changed_fields": "entrée observée pour la première fois",
@@ -95,54 +51,54 @@
       "interpretation_note": "Nouvelle entrée dans la liste publique observée par le collecteur."
     },
     {
-      "event_at": "2026-12-30T13:53:53+00:00",
+      "event_at": "2027-01-01T14:44:06+00:00",
       "event_type": "nouvelle_entree",
+      "record_key": "bba83354ec2cec52c12e",
+      "specialty": "Cidermex, pommade ophtalmique – [néomycine (sulfate de), triamcinolone (acétonide de)] [MAJ]",
+      "previous_status": "",
+      "current_status": "Arrêt de commercialisation",
+      "changed_fields": "entrée observée pour la première fois",
+      "source_url": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
+      "interpretation_note": "Nouvelle entrée dans la liste publique observée par le collecteur."
+    },
+    {
+      "event_at": "2027-01-01T14:44:06+00:00",
+      "event_type": "modification",
+      "record_key": "fce91de46aeac3d6d42f",
+      "specialty": "Microval, comprimé enrobé – [lévonorgestrel] [MAJ]",
+      "previous_status": "Rupture de stock",
+      "current_status": "Rupture de stock",
+      "changed_fields": "source_updated_at",
+      "source_url": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
+      "interpretation_note": "Modification des informations publiées ; vérifier le détail sur la page ANSM."
+    },
+    {
+      "event_at": "2027-01-01T14:44:06+00:00",
+      "event_type": "nouvelle_entree",
+      "record_key": "931d5d82ddb1bb115fb7",
+      "specialty": "Spécialités à base de céfixime enfants 100 mg/5 ml, poudre pour suspension buvable en flacon – [céfixime] [MAJ]",
+      "previous_status": "",
+      "current_status": "Tension d'approvisionnement",
+      "changed_fields": "entrée observée pour la première fois",
+      "source_url": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
+      "interpretation_note": "Nouvelle entrée dans la liste publique observée par le collecteur."
+    },
+    {
+      "event_at": "2027-01-01T14:44:06+00:00",
+      "event_type": "sortie_de_liste",
+      "record_key": "b26464bd7a6d2dbd5507",
+      "specialty": "Cidermex, pommade ophtalmique – [néomycine (sulfate de), triamcinolone (acétonide de)]",
+      "previous_status": "Tension d'approvisionnement",
+      "current_status": "",
+      "changed_fields": "entrée absente du dernier instantané",
+      "source_url": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
+      "interpretation_note": "Sortie de la liste observée. Ne signifie pas à elle seule que la disponibilité est rétablie."
+    },
+    {
+      "event_at": "2027-01-01T14:44:06+00:00",
+      "event_type": "sortie_de_liste",
       "record_key": "f19b8d342dc7e12f6c83",
       "specialty": "Spécialités à base de céfixime enfants 100 mg/5 ml, poudre pour suspension buvable en flacon – [céfixime]",
-      "previous_status": "",
-      "current_status": "Tension d'approvisionnement",
-      "changed_fields": "entrée observée pour la première fois",
-      "source_url": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
-      "interpretation_note": "Nouvelle entrée dans la liste publique observée par le collecteur."
-    },
-    {
-      "event_at": "2026-12-30T13:53:53+00:00",
-      "event_type": "nouvelle_entree",
-      "record_key": "117e5d30231dd809c637",
-      "specialty": "Xurta 20 mg et 40 mg, gélule – [lisdexamfétamine (dimésilate de)] [MAJ]",
-      "previous_status": "",
-      "current_status": "Tension d'approvisionnement",
-      "changed_fields": "entrée observée pour la première fois",
-      "source_url": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
-      "interpretation_note": "Nouvelle entrée dans la liste publique observée par le collecteur."
-    },
-    {
-      "event_at": "2026-12-30T13:53:53+00:00",
-      "event_type": "sortie_de_liste",
-      "record_key": "7c347581a157751bb88e",
-      "specialty": "Xurta 20 mg et 40 mg, gélule – [lisdexamfétamine (dimésilate de)]",
-      "previous_status": "Tension d'approvisionnement",
-      "current_status": "",
-      "changed_fields": "entrée absente du dernier instantané",
-      "source_url": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
-      "interpretation_note": "Sortie de la liste observée. Ne signifie pas à elle seule que la disponibilité est rétablie."
-    },
-    {
-      "event_at": "2026-12-30T13:53:53+00:00",
-      "event_type": "sortie_de_liste",
-      "record_key": "d920bdac9039c4a7d8fe",
-      "specialty": "Diamox 500 mg, poudre et solvant pour préparation injectable – [acétazolamide]",
-      "previous_status": "Tension d'approvisionnement",
-      "current_status": "",
-      "changed_fields": "entrée absente du dernier instantané",
-      "source_url": "https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments",
-      "interpretation_note": "Sortie de la liste observée. Ne signifie pas à elle seule que la disponibilité est rétablie."
-    },
-    {
-      "event_at": "2026-12-30T13:53:53+00:00",
-      "event_type": "sortie_de_liste",
-      "record_key": "ff858d7bc73c2b5783c1",
-      "specialty": "Bosentan 125 mg, comprimé pelliculé – [bosentan monohydraté]",
       "previous_status": "Tension d'approvisionnement",
       "current_status": "",
       "changed_fields": "entrée absente du dernier instantané",
